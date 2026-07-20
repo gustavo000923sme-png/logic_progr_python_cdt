@@ -14,7 +14,7 @@ conteudo_arquivo = arquivo_read.readline()
 linhas = arquivo_read.readlines()
 
 print(linhas[4].strip()) 
-print(linhas[7].strip())
+print(linhas[6].strip())
 
 print(conteudo_arquivo)
 
