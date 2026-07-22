@@ -18,4 +18,4 @@ print(linhas[6].strip())
 
 print(conteudo_arquivo)
 
-arquivo_read.close
+arquivo_read.close 
